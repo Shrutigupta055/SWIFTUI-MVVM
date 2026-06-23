@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>SchemeUserState</key>
+	<dict>
+		<key>sample_ios_project.xcscheme_^#shared#^_</key>
+		<dict>
+			<key>orderHint</key>
+			<integer>0</integer>
+		</dict>
+	</dict>
+	<key>SuppressBuildableAutocreation</key>
+	<dict>
+		<key>D33DE2B92FE1792C004D7FA2</key>
+		<dict>
+			<key>primary</key>
+			<true/>
+		</dict>
+		<key>D33DE2C62FE1792E004D7FA2</key>
+		<dict>
+			<key>primary</key>
+			<true/>
+		</dict>
+		<key>D33DE2D02FE1792E004D7FA2</key>
+		<dict>
+			<key>primary</key>
+			<true/>
+		</dict>
+	</dict>
+</dict>
+</plist>
